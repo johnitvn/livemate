@@ -20,7 +20,7 @@
   "packageManager": "pnpm@10.34.5",
   "private": true,
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/ffmpeg": "^0.13.0",
     "@ffmpeg/util": "^0.12.2",
     "@primeuix/themes": "^2.0.3",
     "drizzle-orm": "^0.45.2",
