@@ -24,7 +24,7 @@
     "@ffmpeg/util": "^0.12.2",
     "@primeuix/themes": "^2.0.3",
     "drizzle-orm": "^0.45.2",
-    "hono": "^4.12.9",
+    "hono": "^5.0.0",
     "howler": "^2.2.4",
     "pinia": "^3.0.4",
     "primeicons": "^7.0.0",
